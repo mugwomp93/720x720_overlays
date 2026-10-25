@@ -83,7 +83,7 @@ It seemed a shame not to add some border decorations to 1playerinsertcoin's awes
 # [Game Boy Pocket (integer scale)](https://github.com/mugwomp93/720x720_overlays/tree/main/720x720%20overlays/GB)
 <img width="1900" height="820" alt="GB_Pocket_4x_integer" src="https://github.com/user-attachments/assets/ba66f946-70a0-485c-8770-8428158a588e" />
 
-Not much to say other than I'm pretty pleased with this one. It uses the Special 4 (TI-83 Legacy) internal palette and there are versions for use either with the new [pixel transparency shader](https://github.com/mattakins/Pixel_Transparency/releases/tag/1.1) or without (the shader changes the palette slightly, so the overlay was adjusted to match).<br>
+Not much to say other than I'm pretty pleased with this one. It uses the Special 4 (TI-83 Legacy) internal palette and there are versions for use either with the [pixel transparency shader](https://github.com/mattakins/Pixel_Transparency/releases/tag/1.1) or without (the shader changes the palette slightly, so the overlay was adjusted to match).<br>
 
 ## Configuration
 <details>
@@ -92,7 +92,7 @@ Not much to say other than I'm pretty pleased with this one. It uses the Special
   ### Installation:
 
   - [Download](https://github.com/mugwomp93/720x720_overlays/tree/main/720x720%20overlays/GB) both the .png and .cfg files for your preferred version (pixel transparency or no shader) and save them to your retroarch > overlays folder.
-  - Optional: If using the pixel transparency shader and it's not already included in your CFW (likely not as of 2026-04-12), download it from [here](https://github.com/mattakins/Pixel_Transparency/releases/tag/1.1) (note: make sure to download the glsl version and not the slang version) and extract the zip to your retroarch > shaders folder.
+  - Optional: If you want to use the pixel transparency shader and it's not already included in your CFW, download it from [here](https://github.com/mattakins/Pixel_Transparency/releases/tag/1.1) (note: make sure to download the glsl version and not the slang version) and extract the zip to your retroarch > shaders folder.
 
   ### Settings:
 
@@ -127,6 +127,14 @@ Not much to say other than I'm pretty pleased with this one. It uses the Special
           > Navigate to retroarch > shaders > pixel_transparency-glsl > handheld and select pixel_transparency.glslp
 
         Apply Changes
+
+        Shader Parameters...
+
+            Shadow X offset > 1.00
+            
+            Shadow Y offset > 1.00
+
+            Shadow opacity > 0.52
 
         Save Preset > Save Content Directory Preset
         
